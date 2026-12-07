@@ -4,7 +4,7 @@ Each question title links to its official LeetCode problem. Problems are grouped
 
 ## 1. Array
 
-### 1. [Two Sum](https://leetcode.com/problems/two-sum/)
+### 1. <a href="https://leetcode.com/problems/two-sum/" target="_blank" rel="noopener noreferrer">Two Sum</a>
 
 Given an integer array `nums` and an integer `target`, return the indices of the two numbers whose sum equals `target`.
 
@@ -18,7 +18,7 @@ You may assume exactly one solution exists, and you cannot use the same element 
 
 **Explanation:** `nums[0] + nums[1] = 2 + 7 = 9`.
 
-### 2. [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+### 2. <a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/" target="_blank" rel="noopener noreferrer">Best Time to Buy and Sell Stock</a>
 
 You are given an array `prices` where `prices[i]` represents the price of a stock on day `i`.
 
@@ -32,7 +32,7 @@ Choose one day to buy and a later day to sell. Return the maximum profit you can
 
 **Explanation:** Buy at price `1` and sell at price `6`. Profit = `6 - 1 = 5`.
 
-### 3. [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
+### 3. <a href="https://leetcode.com/problems/contains-duplicate/" target="_blank" rel="noopener noreferrer">Contains Duplicate</a>
 
 Given an integer array `nums`, return `true` if any value appears at least twice. Return `false` if every element is distinct.
 
@@ -44,7 +44,7 @@ Given an integer array `nums`, return `true` if any value appears at least twice
 
 **Explanation:** The number `1` appears twice.
 
-### 4. [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+### 4. <a href="https://leetcode.com/problems/product-of-array-except-self/" target="_blank" rel="noopener noreferrer">Product of Array Except Self</a>
 
 Given an integer array `nums`, return an array `answer` where `answer[i]` is the product of all elements in `nums` except `nums[i]`.
 
@@ -62,7 +62,7 @@ You must solve it without using division and in O(n) time.
 - Index 2: `1 × 2 × 4 = 8`
 - Index 3: `1 × 2 × 3 = 6`
 
-### 5. [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+### 5. <a href="https://leetcode.com/problems/maximum-subarray/" target="_blank" rel="noopener noreferrer">Maximum Subarray</a>
 
 Given an integer array `nums`, find the subarray with the largest sum, and return its sum.
 
@@ -88,7 +88,7 @@ Given an integer array `nums`, find the subarray with the largest sum, and retur
 
 **Explanation:** The entire array has the largest sum, `23`.
 
-### 6. [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
+### 6. <a href="https://leetcode.com/problems/maximum-product-subarray/" target="_blank" rel="noopener noreferrer">Maximum Product Subarray</a>
 
 Given an integer array `nums`, find a contiguous subarray that has the largest product, and return that product.
 
@@ -106,7 +106,7 @@ Given an integer array `nums`, find a contiguous subarray that has the largest p
 
 **Output:** `0`
 
-### 7. [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+### 7. <a href="https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/" target="_blank" rel="noopener noreferrer">Find Minimum in Rotated Sorted Array</a>
 
 Suppose an array sorted in ascending order is rotated between 1 and `n` times.
 
@@ -126,7 +126,7 @@ Your solution must run in O(log n) time.
 
 **Output:** `0`
 
-### 8. [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
+### 8. <a href="https://leetcode.com/problems/search-in-rotated-sorted-array/" target="_blank" rel="noopener noreferrer">Search in Rotated Sorted Array</a>
 
 Given a sorted array of distinct integers that has been rotated at an unknown pivot, and a target value, return the index of the target.
 
@@ -146,7 +146,7 @@ Your solution must run in O(log n) time.
 
 **Output:** `-1`
 
-### 9. [3Sum](https://leetcode.com/problems/3sum/)
+### 9. <a href="https://leetcode.com/problems/3sum/" target="_blank" rel="noopener noreferrer">3Sum</a>
 
 Given an integer array `nums`, return all unique triplets `[nums[i], nums[j], nums[k]]` such that:
 
@@ -162,7 +162,7 @@ The solution must not contain duplicate triplets.
 
 **Explanation:** Both triplets have a sum of zero.
 
-### 10. [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+### 10. <a href="https://leetcode.com/problems/container-with-most-water/" target="_blank" rel="noopener noreferrer">Container With Most Water</a>
 
 You are given an integer array `height` representing vertical lines.
 
@@ -180,7 +180,7 @@ Choose two lines that, together with the x-axis, form a container. Return the ma
 
 ## 2. Binary
 
-### 11. [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)
+### 11. <a href="https://leetcode.com/problems/sum-of-two-integers/" target="_blank" rel="noopener noreferrer">Sum of Two Integers</a>
 
 Given two integers `a` and `b`, return their sum without using the `+` and `-` operators.
 
@@ -196,7 +196,7 @@ Given two integers `a` and `b`, return their sum without using the `+` and `-` o
 
 **Output:** `5`
 
-### 12. [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)
+### 12. <a href="https://leetcode.com/problems/number-of-1-bits/" target="_blank" rel="noopener noreferrer">Number of 1 Bits</a>
 
 Given a positive integer `n`, return the number of set bits (bits with value `1`) in its binary representation.
 
@@ -214,7 +214,7 @@ Given a positive integer `n`, return the number of set bits (bits with value `1`
 
 **Output:** `1`
 
-### 13. [Counting Bits](https://leetcode.com/problems/counting-bits/)
+### 13. <a href="https://leetcode.com/problems/counting-bits/" target="_blank" rel="noopener noreferrer">Counting Bits</a>
 
 Given an integer `n`, return an array `ans` of length `n + 1`, where `ans[i]` is the number of set bits in the binary representation of `i`.
 
@@ -230,7 +230,7 @@ Given an integer `n`, return an array `ans` of length `n + 1`, where `ans[i]` is
 
 **Output:** `[0,1,1,2,1,2]`
 
-### 14. [Missing Number](https://leetcode.com/problems/missing-number/)
+### 14. <a href="https://leetcode.com/problems/missing-number/" target="_blank" rel="noopener noreferrer">Missing Number</a>
 
 Given an array `nums` containing `n` distinct numbers in the range `[0,n]`, return the only number in the range that is missing from the array.
 
@@ -246,7 +246,7 @@ Given an array `nums` containing `n` distinct numbers in the range `[0,n]`, retu
 
 **Output:** `2`
 
-### 15. [Reverse Bits](https://leetcode.com/problems/reverse-bits/)
+### 15. <a href="https://leetcode.com/problems/reverse-bits/" target="_blank" rel="noopener noreferrer">Reverse Bits</a>
 
 Reverse the bits of a given 32-bit unsigned integer and return the resulting integer.
 
@@ -262,7 +262,7 @@ Reverse the bits of a given 32-bit unsigned integer and return the resulting int
 
 ## 3. Dynamic Programming
 
-### 16. [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
+### 16. <a href="https://leetcode.com/problems/climbing-stairs/" target="_blank" rel="noopener noreferrer">Climbing Stairs</a>
 
 You are climbing a staircase with `n` steps.
 
@@ -284,7 +284,7 @@ Each time you can climb either one step or two steps. Return the number of disti
 
 **Explanation:** There are three ways: `1 + 1 + 1`, `1 + 2`, and `2 + 1`.
 
-### 17. [Coin Change](https://leetcode.com/problems/coin-change/)
+### 17. <a href="https://leetcode.com/problems/coin-change/" target="_blank" rel="noopener noreferrer">Coin Change</a>
 
 You are given an integer array `coins` representing different coin denominations and an integer `amount` representing the total amount of money.
 
@@ -306,7 +306,7 @@ If the amount cannot be made up by any combination of coins, return `-1`.
 
 **Output:** `-1`
 
-### 18. [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
+### 18. <a href="https://leetcode.com/problems/longest-increasing-subsequence/" target="_blank" rel="noopener noreferrer">Longest Increasing Subsequence</a>
 
 Given an integer array `nums`, return the length of the longest strictly increasing subsequence.
 
@@ -326,7 +326,7 @@ A subsequence does not need to be contiguous.
 
 **Output:** `4`
 
-### 19. [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
+### 19. <a href="https://leetcode.com/problems/longest-common-subsequence/" target="_blank" rel="noopener noreferrer">Longest Common Subsequence</a>
 
 Given two strings `text1` and `text2`, return the length of their longest common subsequence.
 
@@ -346,7 +346,7 @@ A subsequence is formed by deleting zero or more characters without changing the
 
 **Output:** `0`
 
-### 20. [Word Break](https://leetcode.com/problems/word-break/)
+### 20. <a href="https://leetcode.com/problems/word-break/" target="_blank" rel="noopener noreferrer">Word Break</a>
 
 Given a string `s` and a dictionary of strings `wordDict`, determine whether `s` can be segmented into a sequence of one or more dictionary words.
 
@@ -366,7 +366,7 @@ A dictionary word may be reused multiple times.
 
 **Output:** `true`
 
-### 21. [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/)
+### 21. <a href="https://leetcode.com/problems/combination-sum-iv/" target="_blank" rel="noopener noreferrer">Combination Sum IV</a>
 
 Given an array of distinct positive integers `nums` and a target integer `target`, return the number of possible combinations that add up to the target.
 
@@ -388,7 +388,7 @@ Different orders of the same numbers count as different combinations.
 - `1 + 3`
 - `3 + 1`
 
-### 22. [House Robber](https://leetcode.com/problems/house-robber/)
+### 22. <a href="https://leetcode.com/problems/house-robber/" target="_blank" rel="noopener noreferrer">House Robber</a>
 
 You are a professional robber planning to rob houses along a street.
 
@@ -410,7 +410,7 @@ Given an integer array `nums`, return the maximum amount of money you can rob.
 
 **Output:** `12`
 
-### 23. [House Robber II](https://leetcode.com/problems/house-robber-ii/)
+### 23. <a href="https://leetcode.com/problems/house-robber-ii/" target="_blank" rel="noopener noreferrer">House Robber II</a>
 
 All houses are arranged in a circle. The first and last houses are adjacent.
 
@@ -430,7 +430,7 @@ You cannot rob two adjacent houses. Return the maximum amount of money you can r
 
 **Output:** `4`
 
-### 24. [Decode Ways](https://leetcode.com/problems/decode-ways/)
+### 24. <a href="https://leetcode.com/problems/decode-ways/" target="_blank" rel="noopener noreferrer">Decode Ways</a>
 
 A message containing letters from `A` to `Z` can be encoded using numbers:
 
@@ -459,7 +459,7 @@ A leading or standalone zero cannot be decoded.
 
 **Explanation:** It can be decoded as `"BZ"`, `"VF"`, or `"BBF"`.
 
-### 25. [Unique Paths](https://leetcode.com/problems/unique-paths/)
+### 25. <a href="https://leetcode.com/problems/unique-paths/" target="_blank" rel="noopener noreferrer">Unique Paths</a>
 
 There is an `m x n` grid. A robot starts at the top-left corner and wants to reach the bottom-right corner.
 
@@ -481,7 +481,7 @@ Return the number of possible unique paths.
 
 **Explanation:** The robot can move `Right → Down → Down`, `Down → Right → Down`, or `Down → Down → Right`.
 
-### 26. [Jump Game](https://leetcode.com/problems/jump-game/)
+### 26. <a href="https://leetcode.com/problems/jump-game/" target="_blank" rel="noopener noreferrer">Jump Game</a>
 
 You are given an integer array `nums`. Each element represents the maximum jump length from that position.
 
@@ -507,7 +507,7 @@ Initially, you are at the first index. Return `true` if you can reach the last i
 
 ## 4. Graph
 
-### 27. [Clone Graph](https://leetcode.com/problems/clone-graph/)
+### 27. <a href="https://leetcode.com/problems/clone-graph/" target="_blank" rel="noopener noreferrer">Clone Graph</a>
 
 Given a reference to a node in a connected undirected graph, return a deep copy of the graph.
 
@@ -521,7 +521,7 @@ Each node contains a value and a list of its neighbors.
 
 **Explanation:** Return a new graph with the same structure and values, without reusing the original nodes.
 
-### 28. [Course Schedule](https://leetcode.com/problems/course-schedule/)
+### 28. <a href="https://leetcode.com/problems/course-schedule/" target="_blank" rel="noopener noreferrer">Course Schedule</a>
 
 There are `numCourses` courses labeled from `0` to `numCourses - 1`.
 
@@ -545,7 +545,7 @@ Return `true` if you can finish all courses; otherwise return `false`.
 
 **Explanation:** The prerequisites form a cycle.
 
-### 29. [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
+### 29. <a href="https://leetcode.com/problems/pacific-atlantic-water-flow/" target="_blank" rel="noopener noreferrer">Pacific Atlantic Water Flow</a>
 
 You are given an `m x n` matrix of non-negative integers representing the height of each cell.
 
@@ -565,7 +565,7 @@ Return all coordinates where water can flow to both oceans.
 
 `[[0,4],[1,3],[1,4],[2,2],[3,0],[3,1],[4,0]]`
 
-### 30. [Number of Islands](https://leetcode.com/problems/number-of-islands/)
+### 30. <a href="https://leetcode.com/problems/number-of-islands/" target="_blank" rel="noopener noreferrer">Number of Islands</a>
 
 Given an `m x n` grid consisting of `'1'` (land) and `'0'` (water), return the number of islands.
 
@@ -581,7 +581,7 @@ An island is formed by connecting adjacent land cells horizontally or vertically
 
 **Explanation:** There are two connected groups of land cells.
 
-### 31. [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
+### 31. <a href="https://leetcode.com/problems/longest-consecutive-sequence/" target="_blank" rel="noopener noreferrer">Longest Consecutive Sequence</a>
 
 Given an unsorted integer array `nums`, return the length of the longest consecutive elements sequence.
 
@@ -595,7 +595,7 @@ Your solution must run in O(n) time.
 
 **Explanation:** The longest consecutive sequence is `[1,2,3,4]`.
 
-### 32. [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)
+### 32. <a href="https://leetcode.com/problems/alien-dictionary/" target="_blank" rel="noopener noreferrer">Alien Dictionary</a>
 
 Given a sorted list of words from an alien language, determine the order of characters in that language.
 
@@ -611,7 +611,7 @@ Return a valid character order. If the ordering is invalid or impossible, return
 
 **Explanation:** One valid character order is `w → e → r → t → f`.
 
-### 33. [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)
+### 33. <a href="https://leetcode.com/problems/graph-valid-tree/" target="_blank" rel="noopener noreferrer">Graph Valid Tree</a>
 
 You are given `n` nodes labeled from `0` to `n - 1` and an array of undirected edges.
 
@@ -633,7 +633,7 @@ A valid tree must be connected and contain no cycles.
 
 **Explanation:** The graph contains a cycle.
 
-### 34. [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)
+### 34. <a href="https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/" target="_blank" rel="noopener noreferrer">Number of Connected Components in an Undirected Graph</a>
 
 You are given `n` nodes and an array of undirected edges.
 
@@ -651,7 +651,7 @@ Return the number of connected components in the graph.
 
 ## 5. Interval
 
-### 35. [Insert Interval](https://leetcode.com/problems/insert-interval/)
+### 35. <a href="https://leetcode.com/problems/insert-interval/" target="_blank" rel="noopener noreferrer">Insert Interval</a>
 
 You are given a list of non-overlapping intervals sorted by their start times and a new interval.
 
@@ -667,7 +667,7 @@ Return the updated list of intervals.
 
 **Explanation:** The new interval `[2,5]` overlaps with `[1,3]`, so they are merged.
 
-### 36. [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
+### 36. <a href="https://leetcode.com/problems/merge-intervals/" target="_blank" rel="noopener noreferrer">Merge Intervals</a>
 
 Given an array of intervals, merge all overlapping intervals and return an array of non-overlapping intervals.
 
@@ -679,7 +679,7 @@ Given an array of intervals, merge all overlapping intervals and return an array
 
 **Explanation:** `[1,3]` and `[2,6]` overlap and are merged into `[1,6]`.
 
-### 37. [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
+### 37. <a href="https://leetcode.com/problems/non-overlapping-intervals/" target="_blank" rel="noopener noreferrer">Non-overlapping Intervals</a>
 
 Given an array of intervals, return the minimum number of intervals you need to remove to make the remaining intervals non-overlapping.
 
@@ -691,7 +691,7 @@ Given an array of intervals, return the minimum number of intervals you need to 
 
 **Explanation:** Remove `[1,3]` to make the remaining intervals non-overlapping.
 
-### 38. [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/)
+### 38. <a href="https://leetcode.com/problems/meeting-rooms/" target="_blank" rel="noopener noreferrer">Meeting Rooms</a>
 
 Given an array of meeting time intervals, determine if a person can attend all meetings without any overlap.
 
@@ -711,7 +711,7 @@ Each interval contains a start time and an end time.
 
 **Output:** `true`
 
-### 39. [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/)
+### 39. <a href="https://leetcode.com/problems/meeting-rooms-ii/" target="_blank" rel="noopener noreferrer">Meeting Rooms II</a>
 
 Given an array of meeting time intervals, return the minimum number of conference rooms required to hold all meetings.
 
@@ -733,7 +733,7 @@ Given an array of meeting time intervals, return the minimum number of conferenc
 
 ## 6. Linked List
 
-### 40. [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)
+### 40. <a href="https://leetcode.com/problems/reverse-linked-list/" target="_blank" rel="noopener noreferrer">Reverse Linked List</a>
 
 Given the head of a singly linked list, reverse the list and return the new head.
 
@@ -749,7 +749,7 @@ Given the head of a singly linked list, reverse the list and return the new head
 
 **Output:** `[2,1]`
 
-### 41. [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
+### 41. <a href="https://leetcode.com/problems/linked-list-cycle/" target="_blank" rel="noopener noreferrer">Linked List Cycle</a>
 
 Given the head of a linked list, determine whether the linked list contains a cycle.
 
@@ -771,7 +771,7 @@ A cycle exists if some node can be reached again by continuously following the `
 
 **Explanation:** There is no cycle.
 
-### 42. [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+### 42. <a href="https://leetcode.com/problems/merge-two-sorted-lists/" target="_blank" rel="noopener noreferrer">Merge Two Sorted Lists</a>
 
 You are given the heads of two sorted linked lists, `list1` and `list2`.
 
@@ -783,7 +783,7 @@ Merge the two lists into one sorted linked list and return its head.
 
 **Output:** `[1,1,2,3,4,4]`
 
-### 43. [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+### 43. <a href="https://leetcode.com/problems/merge-k-sorted-lists/" target="_blank" rel="noopener noreferrer">Merge K Sorted Lists</a>
 
 You are given an array of `k` linked lists, where each linked list is sorted in ascending order.
 
@@ -797,7 +797,7 @@ Merge all the linked lists into one sorted linked list and return its head.
 
 **Explanation:** All three sorted linked lists are merged into one sorted list.
 
-### 44. [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
+### 44. <a href="https://leetcode.com/problems/remove-nth-node-from-end-of-list/" target="_blank" rel="noopener noreferrer">Remove Nth Node From End of List</a>
 
 Given the head of a linked list, remove the `nth` node from the end of the list and return its head.
 
@@ -809,7 +809,7 @@ Given the head of a linked list, remove the `nth` node from the end of the list 
 
 **Explanation:** The second node from the end is `4`, so it is removed.
 
-### 45. [Reorder List](https://leetcode.com/problems/reorder-list/)
+### 45. <a href="https://leetcode.com/problems/reorder-list/" target="_blank" rel="noopener noreferrer">Reorder List</a>
 
 You are given the head of a singly linked list.
 
@@ -839,7 +839,7 @@ You must reorder the list in place without changing the values inside the nodes.
 
 ## 7. Matrix
 
-### 46. [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)
+### 46. <a href="https://leetcode.com/problems/set-matrix-zeroes/" target="_blank" rel="noopener noreferrer">Set Matrix Zeroes</a>
 
 Given an `m x n` integer matrix, if an element is `0`, set its entire row and column to `0`.
 
@@ -857,7 +857,7 @@ You must perform the operation in place.
 
 **Output:** `[[0,0,0,0],[0,4,5,0],[0,3,1,0]]`
 
-### 47. [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
+### 47. <a href="https://leetcode.com/problems/spiral-matrix/" target="_blank" rel="noopener noreferrer">Spiral Matrix</a>
 
 Given an `m x n` matrix, return all elements of the matrix in spiral order.
 
@@ -875,7 +875,7 @@ Start from the top-left corner and move clockwise.
 
 **Output:** `[1,2,3,4,8,12,11,10,9,5,6,7]`
 
-### 48. [Rotate Image](https://leetcode.com/problems/rotate-image/)
+### 48. <a href="https://leetcode.com/problems/rotate-image/" target="_blank" rel="noopener noreferrer">Rotate Image</a>
 
 You are given an `n x n` 2D matrix representing an image.
 
@@ -895,7 +895,7 @@ You must rotate the image in place without creating another matrix.
 
 **Output:** `[[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]`
 
-### 49. [Word Search](https://leetcode.com/problems/word-search/)
+### 49. <a href="https://leetcode.com/problems/word-search/" target="_blank" rel="noopener noreferrer">Word Search</a>
 
 Given an `m x n` grid of characters and a string `word`, return `true` if the word exists in the grid.
 
@@ -927,7 +927,7 @@ The same cell cannot be used more than once in a word.
 
 ## 8. String
 
-### 50. [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+### 50. <a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/" target="_blank" rel="noopener noreferrer">Longest Substring Without Repeating Characters</a>
 
 Given a string `s`, find the length of the longest substring without repeating characters.
 
@@ -947,7 +947,7 @@ A substring must contain consecutive characters.
 
 **Output:** `1`
 
-### 51. [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
+### 51. <a href="https://leetcode.com/problems/longest-repeating-character-replacement/" target="_blank" rel="noopener noreferrer">Longest Repeating Character Replacement</a>
 
 You are given a string `s` consisting of uppercase English letters and an integer `k`.
 
@@ -969,7 +969,7 @@ Return the length of the longest substring containing the same letter after perf
 
 **Output:** `4`
 
-### 52. [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
+### 52. <a href="https://leetcode.com/problems/minimum-window-substring/" target="_blank" rel="noopener noreferrer">Minimum Window Substring</a>
 
 Given two strings `s` and `t`, return the minimum window substring of `s` such that every character in `t`, including duplicate characters, is included in the window.
 
@@ -989,7 +989,7 @@ If no such substring exists, return an empty string.
 
 **Output:** `"a"`
 
-### 53. [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
+### 53. <a href="https://leetcode.com/problems/valid-anagram/" target="_blank" rel="noopener noreferrer">Valid Anagram</a>
 
 Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.
 
@@ -1007,7 +1007,7 @@ An anagram contains exactly the same characters with the same frequencies, but p
 
 **Output:** `false`
 
-### 54. [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
+### 54. <a href="https://leetcode.com/problems/group-anagrams/" target="_blank" rel="noopener noreferrer">Group Anagrams</a>
 
 Given an array of strings `strs`, group the anagrams together.
 
@@ -1027,7 +1027,7 @@ You can return the answer in any order.
 
 **Output:** `[[""]]`
 
-### 55. [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
+### 55. <a href="https://leetcode.com/problems/valid-parentheses/" target="_blank" rel="noopener noreferrer">Valid Parentheses</a>
 
 Given a string `s` containing only the characters `(`, `)`, `{`, `}`, `[` and `]`, determine whether the input string is valid.
 
@@ -1053,7 +1053,7 @@ A string is valid if:
 
 **Output:** `false`
 
-### 56. [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+### 56. <a href="https://leetcode.com/problems/valid-palindrome/" target="_blank" rel="noopener noreferrer">Valid Palindrome</a>
 
 Given a string `s`, determine whether it is a palindrome after converting uppercase letters to lowercase and removing all non-alphanumeric characters.
 
@@ -1071,7 +1071,7 @@ Given a string `s`, determine whether it is a palindrome after converting upperc
 
 **Output:** `false`
 
-### 57. [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
+### 57. <a href="https://leetcode.com/problems/longest-palindromic-substring/" target="_blank" rel="noopener noreferrer">Longest Palindromic Substring</a>
 
 Given a string `s`, return the longest palindromic substring in `s`.
 
@@ -1091,7 +1091,7 @@ A palindrome reads the same forward and backward.
 
 **Output:** `"bb"`
 
-### 58. [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)
+### 58. <a href="https://leetcode.com/problems/palindromic-substrings/" target="_blank" rel="noopener noreferrer">Palindromic Substrings</a>
 
 Given a string `s`, return the number of palindromic substrings in it.
 
@@ -1113,7 +1113,7 @@ A substring is a contiguous sequence of characters. Different starting positions
 
 **Explanation:** The palindromic substrings are `"a"` three times, `"aa"` two times, and `"aaa"` once.
 
-### 59. [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)
+### 59. <a href="https://leetcode.com/problems/encode-and-decode-strings/" target="_blank" rel="noopener noreferrer">Encode and Decode Strings</a>
 
 Design an algorithm to encode a list of strings into a single string and decode that string back into the original list.
 
@@ -1133,7 +1133,7 @@ The encoding must preserve all string contents, including empty strings and stri
 
 ## 9. Tree
 
-### 60. [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+### 60. <a href="https://leetcode.com/problems/maximum-depth-of-binary-tree/" target="_blank" rel="noopener noreferrer">Maximum Depth of Binary Tree</a>
 
 Given the root of a binary tree, return its maximum depth.
 
@@ -1153,7 +1153,7 @@ The maximum depth is the number of nodes along the longest path from the root no
 
 **Output:** `2`
 
-### 61. [Same Tree](https://leetcode.com/problems/same-tree/)
+### 61. <a href="https://leetcode.com/problems/same-tree/" target="_blank" rel="noopener noreferrer">Same Tree</a>
 
 Given the roots of two binary trees `p` and `q`, determine whether they are the same.
 
@@ -1171,7 +1171,7 @@ Two binary trees are considered the same if they are structurally identical and 
 
 **Output:** `false`
 
-### 62. [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
+### 62. <a href="https://leetcode.com/problems/invert-binary-tree/" target="_blank" rel="noopener noreferrer">Invert Binary Tree</a>
 
 Given the root of a binary tree, invert the tree and return its root.
 
@@ -1185,7 +1185,7 @@ Inverting a tree means swapping the left and right children of every node.
 
 **Explanation:** Every node's left and right subtrees are swapped.
 
-### 63. [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
+### 63. <a href="https://leetcode.com/problems/binary-tree-maximum-path-sum/" target="_blank" rel="noopener noreferrer">Binary Tree Maximum Path Sum</a>
 
 A path in a binary tree is a sequence of nodes where each pair of adjacent nodes is connected by an edge.
 
@@ -1209,7 +1209,7 @@ Given the root of a binary tree, return the maximum path sum.
 
 **Explanation:** The path `15 → 20 → 7` has the maximum sum.
 
-### 64. [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
+### 64. <a href="https://leetcode.com/problems/binary-tree-level-order-traversal/" target="_blank" rel="noopener noreferrer">Binary Tree Level Order Traversal</a>
 
 Given the root of a binary tree, return its level-order traversal.
 
@@ -1227,7 +1227,7 @@ Level-order traversal means visiting nodes level by level from left to right.
 
 **Output:** `[[1]]`
 
-### 65. [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
+### 65. <a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/" target="_blank" rel="noopener noreferrer">Serialize and Deserialize Binary Tree</a>
 
 Design an algorithm to serialize and deserialize a binary tree.
 
@@ -1247,7 +1247,7 @@ The deserialized tree must have the same structure and node values as the origin
 
 **Explanation:** The tree reconstructed from the serialized string must be identical to the original tree.
 
-### 66. [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
+### 66. <a href="https://leetcode.com/problems/subtree-of-another-tree/" target="_blank" rel="noopener noreferrer">Subtree of Another Tree</a>
 
 Given the roots of two binary trees `root` and `subRoot`, return `true` if `subRoot` is a subtree of `root`.
 
@@ -1265,7 +1265,7 @@ A subtree must match both the structure and values of a part of the main tree.
 
 **Output:** `false`
 
-### 67. [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
+### 67. <a href="https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/" target="_blank" rel="noopener noreferrer">Construct Binary Tree from Preorder and Inorder Traversal</a>
 
 Given two integer arrays `preorder` and `inorder`, where `preorder` is the preorder traversal of a binary tree and `inorder` is the inorder traversal of the same tree, construct and return the binary tree.
 
@@ -1279,7 +1279,7 @@ Assume all values are unique.
 
 **Explanation:** Reconstruct the binary tree using the given traversal arrays.
 
-### 68. [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
+### 68. <a href="https://leetcode.com/problems/validate-binary-search-tree/" target="_blank" rel="noopener noreferrer">Validate Binary Search Tree</a>
 
 Given the root of a binary tree, determine whether it is a valid binary search tree (BST).
 
@@ -1302,7 +1302,7 @@ A valid BST must satisfy:
 
 **Explanation:** Node `3` is in the right subtree of `5` but is smaller than `5`.
 
-### 69. [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
+### 69. <a href="https://leetcode.com/problems/kth-smallest-element-in-a-bst/" target="_blank" rel="noopener noreferrer">Kth Smallest Element in a BST</a>
 
 Given the root of a binary search tree and an integer `k`, return the `k`th smallest value among all the nodes in the tree.
 
@@ -1318,7 +1318,7 @@ Given the root of a binary search tree and an integer `k`, return the `k`th smal
 
 **Output:** `3`
 
-### 70. [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)
+### 70. <a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/" target="_blank" rel="noopener noreferrer">Lowest Common Ancestor of a Binary Search Tree</a>
 
 Given a binary search tree and two nodes `p` and `q`, find their lowest common ancestor (LCA).
 
@@ -1338,7 +1338,7 @@ The lowest common ancestor is the lowest node in the tree that has both `p` and 
 
 **Output:** `2`
 
-### 71. [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
+### 71. <a href="https://leetcode.com/problems/implement-trie-prefix-tree/" target="_blank" rel="noopener noreferrer">Implement Trie (Prefix Tree)</a>
 
 Implement a trie (prefix tree) that supports the following operations:
 
@@ -1368,7 +1368,7 @@ Implement a trie (prefix tree) that supports the following operations:
 
 **Explanation:** Initially `"apple"` exists, but `"app"` is not yet a complete stored word. After inserting `"app"`, searching for it returns `true`.
 
-### 72. [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)
+### 72. <a href="https://leetcode.com/problems/design-add-and-search-words-data-structure/" target="_blank" rel="noopener noreferrer">Design Add and Search Words Data Structure</a>
 
 Design a data structure that supports adding words and searching for words.
 
@@ -1403,7 +1403,7 @@ The search pattern may contain `.` characters, where each dot can represent any 
 
 **Explanation:** `"."` matches any one character.
 
-### 73. [Word Search II](https://leetcode.com/problems/word-search-ii/)
+### 73. <a href="https://leetcode.com/problems/word-search-ii/" target="_blank" rel="noopener noreferrer">Word Search II</a>
 
 Given an `m x n` board of characters and a list of strings `words`, return all words that can be found in the board.
 
@@ -1427,7 +1427,7 @@ The same cell cannot be used more than once in a word.
 
 ## 10. Heap
 
-### 74. [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+### 74. <a href="https://leetcode.com/problems/merge-k-sorted-lists/" target="_blank" rel="noopener noreferrer">Merge K Sorted Lists</a>
 
 You are given an array of `k` linked lists, where each linked list is sorted in ascending order.
 
@@ -1441,7 +1441,7 @@ Merge all the linked lists into one sorted linked list and return its head.
 
 **Explanation:** All three sorted linked lists are merged into one sorted linked list.
 
-### 75. [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
+### 75. <a href="https://leetcode.com/problems/top-k-frequent-elements/" target="_blank" rel="noopener noreferrer">Top K Frequent Elements</a>
 
 Given an integer array `nums` and an integer `k`, return the `k` most frequent elements.
 
@@ -1463,7 +1463,7 @@ Your algorithm should be better than O(n log n).
 
 **Output:** `[1]`
 
-### 76. [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)
+### 76. <a href="https://leetcode.com/problems/find-median-from-data-stream/" target="_blank" rel="noopener noreferrer">Find Median from Data Stream</a>
 
 The median is the middle value in an ordered integer list.
 
